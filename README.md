@@ -2,7 +2,7 @@
 
 Sistema web de controle de estoque e compras para pizzarias de pequeno porte. Mostra o que precisa ser reposto, quanto a próxima compra vai custar e compara o valor previsto com o valor pago.
 
-🔗 Acesse o app: [COLE AQUI O LINK DO NETLIFY]
+
 
 Projeto desenvolvido no Desafio de 30 dias, com final na Universidade de Mogi das Cruzes (UMC), em novembro de 2026.
 
@@ -44,5 +44,4 @@ Testes
 O MVP foi validado com 21 casos de teste automatizados de ponta a ponta (Playwright + Chromium), cobrindo cadastro, ajuste de estoque, filtros, lista para WhatsApp, registro de compra, histórico, exportações, persistência e responsividade.
 
 Limitações conhecidas
-Os dados ficam salvos no navegador do aparelho em que foram digitados
-Não há login nem controle de acesso por usuário# projeto-estoque-pizzaria
+Os dados ficam salvos no navegador do aparelho que foi executado.
